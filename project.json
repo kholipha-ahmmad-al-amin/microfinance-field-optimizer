@@ -1,0 +1,17 @@
+{
+  "number": 168,
+  "name": "microfinance-field-optimizer",
+  "title": "Microfinance Field Optimizer",
+  "niche": "field collection route and repayment planning",
+  "target_user": "microfinance officers",
+  "primary_skill": "JavaScript workflow design",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "choose a better allocation or sequence under constraints for field collection route and repayment planning.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain microfinance-field addresses field collection route and repayment planning; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 17,
+  "workflow_index": 8
+}
